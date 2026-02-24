@@ -25,6 +25,8 @@ extern "C" {
     extern void *hashtable_lookup(Hashtable *ht, void *key);
     extern bool hashtable_delete(Hashtable *ht, void *key);
 
+    extern bool hashtable_empty(Hashtable *ht);
+
 /* Ends C function definitions when using C++ */
 #ifdef __cplusplus
 }

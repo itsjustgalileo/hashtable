@@ -1,4 +1,7 @@
-#include <hashtable.h>
+#include "hashtable.h"
+
+#include <stdio.h>
+#include <string.h>
 
 static bool string_cmp(const void *a, const void *b)
 {
